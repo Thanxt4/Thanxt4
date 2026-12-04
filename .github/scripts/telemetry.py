@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Generate self-hosted telemetry cards (stats, top languages, activity graph).
+"""Generate self-hosted telemetry cards (stats, top languages).
 
-Replaces the public github-readme-stats / activity-graph Vercel instances,
+Replaces the public github-readme-stats Vercel instance,
 which are rate-limited and often return broken images.
 
 Usage:  GITHUB_TOKEN=... python telemetry.py <username> <out_dir>
@@ -11,7 +11,7 @@ import json
 import os
 import sys
 import urllib.request
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timezone
 from html import escape
 
 MONO = "Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace"
@@ -27,11 +27,9 @@ THEMES = {
 STYLE = """<style>
 @keyframes fade { from {opacity:0; transform:translateY(4px)} to {opacity:1; transform:none} }
 @keyframes fill { from { transform: scaleX(0) } to { transform: scaleX(1) } }
-@keyframes draw { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
 @keyframes led { 0%,100% {opacity:1} 50% {opacity:.25} }
 .row { opacity:0; animation: fade .5s ease-out forwards; }
 .meter { transform-box: fill-box; transform-origin: left; animation: fill 1.4s cubic-bezier(.2,.8,.2,1) .2s both; }
-.line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2s ease-out .2s forwards; }
 .led { animation: led 1.8s ease-in-out infinite; }
 </style>"""
 
@@ -68,10 +66,7 @@ query($login: String!) {
     }
     contributionsCollection {
       contributionYears
-      contributionCalendar {
-        totalContributions
-        weeks { contributionDays { date contributionCount } }
-      }
+      contributionCalendar { totalContributions }
     }
   }
 }"""
@@ -106,7 +101,6 @@ def fetch(login, token):
             langs.setdefault(n, {"size": 0, "color": e["node"]["color"] or "#7FA392"})
             langs[n]["size"] += e["size"]
 
-    days = [d for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
     return {
         "stars": sum(r["stargazerCount"] for r in u["repositories"]["nodes"]),
         "repos": u["repositories"]["totalCount"],
@@ -118,18 +112,12 @@ def fetch(login, token):
         "total": total,
         "year_total": cc["contributionCalendar"]["totalContributions"],
         "langs": langs,
-        "days": [(d["date"], d["contributionCount"]) for d in days],
     }
 
 
 def demo():
-    import random
-    random.seed(4)
-    today = date.today()
-    days = [((today - timedelta(days=i)).isoformat(), max(0, int(random.gauss(1.5, 2.5))))
-            for i in range(364, -1, -1)]
     return {"stars": 12, "repos": 18, "followers": 9, "commits": 284, "prs": 21, "issues": 6,
-            "contributed": 7, "total": 412, "year_total": 101, "days": days,
+            "contributed": 7, "total": 412, "year_total": 101,
             "langs": {"Python": {"size": 520000, "color": "#3572A5"},
                       "JavaScript": {"size": 210000, "color": "#f1e05a"},
                       "HTML": {"size": 120000, "color": "#e34c26"},
@@ -220,39 +208,6 @@ def langs_card(d, c, n=6):
     return svg(w, h, body, "Top languages")
 
 
-def activity_card(d, c, span=31):
-    w, h = 1000, 300
-    days = d["days"][-span:]
-    vals = [v for _, v in days] or [0]
-    top = max(4, -(-max(vals) // 4) * 4)  # round up so grid labels are whole numbers
-    left, right, ytop, ybot = 56, w - 28, 92, h - 46
-    pw, ph = right - left, ybot - ytop
-    sx = pw / max(len(vals) - 1, 1)
-    pts = [(left + i * sx, ybot - ph * v / top) for i, v in enumerate(vals)]
-
-    body = frame(w, h, c, "T-03", "CONTRIBUTION ACTIVITY",
-                 f"LAST {span} DAYS · {sum(vals)} CONTRIBUTIONS")
-    body.append(f'<defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1">'
-                f'<stop offset="0" stop-color="{c["accent"]}" stop-opacity=".35"/>'
-                f'<stop offset="1" stop-color="{c["accent"]}" stop-opacity="0"/></linearGradient></defs>')
-    for k in range(5):  # grid + y labels
-        y = ybot - ph * k / 4
-        body.append(f'<path d="M{left} {y:.1f}H{right}" stroke="{c["border"]}" stroke-dasharray="3 5"/>')
-        body.append(t(left - 12, y + 4, round(top * k / 4), 10, c["muted"], MONO, anchor="end"))
-    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
-    body.append(f'<polygon class="row" style="animation-delay:.6s" points="{left},{ybot} {line} {right},{ybot}" fill="url(#area)"/>')
-    body.append(f'<polyline class="line" pathLength="1" points="{line}" stroke="{c["accent"]}" '
-                f'stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>')
-    for i, ((x, y), (ds, v)) in enumerate(zip(pts, days)):
-        body.append(f'<circle class="row" style="animation-delay:{0.4 + i * 0.04:.2f}s" cx="{x:.1f}" cy="{y:.1f}" '
-                    f'r="{3.5 if v else 2.5}" fill="{c["cyan"] if v else c["bg"]}" stroke="{c["cyan"]}" stroke-width="1.5">'
-                    f'<title>{ds}: {v}</title></circle>')
-        if i % 5 == 0 or i == len(days) - 1:
-            label = datetime.strptime(ds, "%Y-%m-%d").strftime("%b %d")
-            body.append(t(x, ybot + 22, label, 10, c["muted"], MONO, anchor="middle"))
-    return svg(w, h, body, "Contribution activity")
-
-
 def main():
     if len(sys.argv) != 3:
         raise SystemExit(__doc__)
@@ -264,7 +219,7 @@ def main():
         d = fetch(who, token)
     os.makedirs(out, exist_ok=True)
     for name, c in THEMES.items():
-        for card, fn in (("stats", stats_card), ("langs", langs_card), ("activity", activity_card)):
+        for card, fn in (("stats", stats_card), ("langs", langs_card)):
             with open(os.path.join(out, f"{card}-{name}.svg"), "w", encoding="utf-8") as f:
                 f.write(fn(d, c))
     print(f"wrote cards to {out} at {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC")
