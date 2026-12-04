@@ -125,4 +125,4 @@
   <img src="./assets/footer-dark.svg" width="100%" alt="End of line — thanks for visiting" />
 </picture>
 </p>
-<!-- update 1 -->
+<!-- update 2 -->
