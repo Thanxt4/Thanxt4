@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" fill="none">
+<style>
+@keyframes blink { 0%,49% {opacity:1} 50%,100% {opacity:0} }
+@keyframes led { 0%,100% {opacity:1} 50% {opacity:.25} }
+.blink { animation: blink 1.1s steps(1) infinite; }
+.led { animation: led 1.8s ease-in-out infinite; }
+
+    @keyframes flow { from { stroke-dashoffset: 24 } to { stroke-dashoffset: 0 } }
+    .flow { stroke-dasharray: 8 16; animation: flow .9s linear infinite; }
+    @keyframes chev { 0%,100% {opacity:.2} 50% {opacity:1} }
+    .chev { animation: chev 1.8s ease-in-out infinite; }
+    @keyframes glowN { 0%,100% {stroke-opacity:.35} 50% {stroke-opacity:1} }
+    .nodeglow { animation: glowN 6s ease-in-out infinite; }
+    </style>
+<defs><linearGradient id="bus" x1="0" x2="1"><stop offset="0.00" stop-color="#FBBF24"/><stop offset="0.20" stop-color="#F97316"/><stop offset="0.40" stop-color="#22D3EE"/><stop offset="0.60" stop-color="#3DDC84"/><stop offset="0.80" stop-color="#A78BFA"/><stop offset="1.00" stop-color="#F472B6"/></linearGradient></defs>
+<rect width="1000" height="270" rx="16" fill="#06100C"/>
+<rect x=".5" y=".5" width="999" height="269" rx="16" stroke="#1C3A2B"/>
+<text x="24" y="34" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#3DDC84" text-anchor="start" letter-spacing="2">// FROM FACTORY FLOOR TO INSIGHT</text>
+<text x="976" y="34" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" font-weight="600" fill="#7FA392" text-anchor="end" letter-spacing="2">6 STAGES · REAL-TIME</text>
+<path d="M88.0 244H918.0" stroke="#1C3A2B" stroke-width="4" stroke-linecap="round"/>
+<path class="flow" d="M88.0 244H918.0" stroke="url(#bus)" stroke-width="3" stroke-linecap="round"/>
+<circle r="5" cy="244" fill="#E6F4EC"><animate attributeName="cx" from="88.0" to="918.0" dur="4s" repeatCount="indefinite"/><animate attributeName="fill" values="#FBBF24;#F97316;#22D3EE;#3DDC84;#A78BFA;#F472B6" dur="4s" repeatCount="indefinite"/></circle>
+<path d="M88.0 212V244" stroke="#FBBF24" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="88.0" cy="244" r="4" fill="#06100C" stroke="#FBBF24" stroke-width="2"/>
+<rect x="15" y="52" width="146" height="160" rx="12" fill="#0B1813" stroke="#1C3A2B"/>
+<rect class="nodeglow" style="animation-delay:0.00s" x="15" y="52" width="146" height="160" rx="12" stroke="#FBBF24" stroke-width="1.5"/>
+<rect x="27" y="52" width="122" height="3" rx="1.5" fill="#FBBF24"/>
+<text x="88.0" y="80" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#FBBF24" text-anchor="middle" letter-spacing="1">01 · CAPTURE</text>
+<circle cx="88.0" cy="124" r="28" fill="#FBBF24" fill-opacity=".08" stroke="#FBBF24" stroke-opacity=".25"/>
+<g transform="translate(88.0,124) scale(0.9)" stroke="#FBBF24" stroke-width="2.44" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-20" y="-13" width="30" height="26" rx="4"/><circle cx="-5" cy="0" r="7"/><path d="M10 -6 L20 -12 V12 L10 6"/><circle cx="-15" cy="-8" r="1.8" fill="#FF4D6D" stroke="none"/></g>
+<text x="88.0" y="178" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F4EC" text-anchor="middle" >Industrial Cam</text>
+<text x="88.0" y="198" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#7FA392" text-anchor="middle" >high-speed imaging</text>
+<path class="chev" style="animation-delay:0.0s" d="M168.0 118l6 6-6 6" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M254.0 212V244" stroke="#F97316" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="254.0" cy="244" r="4" fill="#06100C" stroke="#F97316" stroke-width="2"/>
+<rect x="181" y="52" width="146" height="160" rx="12" fill="#0B1813" stroke="#1C3A2B"/>
+<rect class="nodeglow" style="animation-delay:0.66s" x="181" y="52" width="146" height="160" rx="12" stroke="#F97316" stroke-width="1.5"/>
+<rect x="193" y="52" width="122" height="3" rx="1.5" fill="#F97316"/>
+<text x="254.0" y="80" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#F97316" text-anchor="middle" letter-spacing="1">02 · CONTROL</text>
+<circle cx="254.0" cy="124" r="28" fill="#F97316" fill-opacity=".08" stroke="#F97316" stroke-opacity=".25"/>
+<g transform="translate(254.0,124) scale(0.9)" stroke="#F97316" stroke-width="2.44" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-16" y="-20" width="32" height="40" rx="4"/><path d="M-16 -10H16"/><circle cx="-8" cy="-1" r="2.2" fill="#3DDC84" stroke="none"/><circle cx="-8" cy="7" r="2.2" fill="#FBBF24" stroke="none"/><circle cx="-8" cy="15" r="2.2" fill="#3DDC84" stroke="none"/><path d="M2 -1h8M2 7h8M2 15h8"/></g>
+<text x="254.0" y="178" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F4EC" text-anchor="middle" >PLC</text>
+<text x="254.0" y="198" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#7FA392" text-anchor="middle" >signals · triggers</text>
+<path class="chev" style="animation-delay:0.3s" d="M334.0 118l6 6-6 6" stroke="#F97316" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420.0 212V244" stroke="#22D3EE" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="420.0" cy="244" r="4" fill="#06100C" stroke="#22D3EE" stroke-width="2"/>
+<rect x="347" y="52" width="146" height="160" rx="12" fill="#0B1813" stroke="#1C3A2B"/>
+<rect class="nodeglow" style="animation-delay:1.32s" x="347" y="52" width="146" height="160" rx="12" stroke="#22D3EE" stroke-width="1.5"/>
+<rect x="359" y="52" width="122" height="3" rx="1.5" fill="#22D3EE"/>
+<text x="420.0" y="80" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="1">03 · EDGE</text>
+<circle cx="420.0" cy="124" r="28" fill="#22D3EE" fill-opacity=".08" stroke="#22D3EE" stroke-opacity=".25"/>
+<g transform="translate(420.0,124) scale(0.9)" stroke="#22D3EE" stroke-width="2.44" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-14" y="-14" width="28" height="28" rx="4"/><rect x="-6" y="-6" width="12" height="12" rx="2"/><path d="M-8 -14v-6M-8 14v6M-14 -8h-6M14 -8h6"/><path d="M0 -14v-6M0 14v6M-14 0h-6M14 0h6"/><path d="M8 -14v-6M8 14v6M-14 8h-6M14 8h6"/></g>
+<text x="420.0" y="178" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F4EC" text-anchor="middle" >Raspberry Pi</text>
+<text x="420.0" y="198" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#7FA392" text-anchor="middle" >on-site compute</text>
+<path class="chev" style="animation-delay:0.6s" d="M500.0 118l6 6-6 6" stroke="#22D3EE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M586.0 212V244" stroke="#3DDC84" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="586.0" cy="244" r="4" fill="#06100C" stroke="#3DDC84" stroke-width="2"/>
+<rect x="513" y="52" width="146" height="160" rx="12" fill="#0B1813" stroke="#1C3A2B"/>
+<rect class="nodeglow" style="animation-delay:1.98s" x="513" y="52" width="146" height="160" rx="12" stroke="#3DDC84" stroke-width="1.5"/>
+<rect x="525" y="52" width="122" height="3" rx="1.5" fill="#3DDC84"/>
+<text x="586.0" y="80" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#3DDC84" text-anchor="middle" letter-spacing="1">04 · VISION</text>
+<circle cx="586.0" cy="124" r="28" fill="#3DDC84" fill-opacity=".08" stroke="#3DDC84" stroke-opacity=".25"/>
+<g transform="translate(586.0,124) scale(0.9)" stroke="#3DDC84" stroke-width="2.44" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-20 -10V-18H-12M12 -18H20V-10M20 10V18H12M-12 18H-20V10"/><rect x="-10" y="-8" width="20" height="18" rx="2" stroke-dasharray="3 3"/><circle cx="0" cy="1" r="4"/></g>
+<text x="586.0" y="178" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F4EC" text-anchor="middle" >YOLO · COCO</text>
+<text x="586.0" y="198" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#7FA392" text-anchor="middle" >detect · count · QC</text>
+<path class="chev" style="animation-delay:0.9s" d="M666.0 118l6 6-6 6" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752.0 212V244" stroke="#A78BFA" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="752.0" cy="244" r="4" fill="#06100C" stroke="#A78BFA" stroke-width="2"/>
+<rect x="679" y="52" width="146" height="160" rx="12" fill="#0B1813" stroke="#1C3A2B"/>
+<rect class="nodeglow" style="animation-delay:2.64s" x="679" y="52" width="146" height="160" rx="12" stroke="#A78BFA" stroke-width="1.5"/>
+<rect x="691" y="52" width="122" height="3" rx="1.5" fill="#A78BFA"/>
+<text x="752.0" y="80" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="1">05 · REASON</text>
+<circle cx="752.0" cy="124" r="28" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".25"/>
+<g transform="translate(752.0,124) scale(0.9)" stroke="#A78BFA" stroke-width="2.44" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-16 -9L0 -14" stroke-opacity=".55" stroke-width="1.4"/><path d="M-16 -9L0 0" stroke-opacity=".55" stroke-width="1.4"/><path d="M-16 -9L0 14" stroke-opacity=".55" stroke-width="1.4"/><path d="M-16 9L0 -14" stroke-opacity=".55" stroke-width="1.4"/><path d="M-16 9L0 0" stroke-opacity=".55" stroke-width="1.4"/><path d="M-16 9L0 14" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 -14L16 -6" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 -14L16 6" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 0L16 -6" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 0L16 6" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 14L16 -6" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 14L16 6" stroke-opacity=".55" stroke-width="1.4"/><circle cx="-16" cy="-9" r="3.6" fill="#06100C"/><circle cx="-16" cy="9" r="3.6" fill="#06100C"/><circle cx="0" cy="-14" r="3.6" fill="#06100C"/><circle cx="0" cy="0" r="3.6" fill="#06100C"/><circle cx="0" cy="14" r="3.6" fill="#06100C"/><circle cx="16" cy="-6" r="3.6" fill="#06100C"/><circle cx="16" cy="6" r="3.6" fill="#06100C"/></g>
+<text x="752.0" y="178" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F4EC" text-anchor="middle" >LLM · VLM</text>
+<text x="752.0" y="198" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#7FA392" text-anchor="middle" >XGBoost · forecast</text>
+<path class="chev" style="animation-delay:1.2s" d="M832.0 118l6 6-6 6" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M918.0 212V244" stroke="#F472B6" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="918.0" cy="244" r="4" fill="#06100C" stroke="#F472B6" stroke-width="2"/>
+<rect x="845" y="52" width="146" height="160" rx="12" fill="#0B1813" stroke="#1C3A2B"/>
+<rect class="nodeglow" style="animation-delay:3.30s" x="845" y="52" width="146" height="160" rx="12" stroke="#F472B6" stroke-width="1.5"/>
+<rect x="857" y="52" width="122" height="3" rx="1.5" fill="#F472B6"/>
+<text x="918.0" y="80" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="1">06 · DELIVER</text>
+<circle cx="918.0" cy="124" r="28" fill="#F472B6" fill-opacity=".08" stroke="#F472B6" stroke-opacity=".25"/>
+<g transform="translate(918.0,124) scale(0.9)" stroke="#F472B6" stroke-width="2.44" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-20" y="-16" width="40" height="32" rx="4"/><path d="M-20 -8H20"/><path d="M-12 10V4M-5 10V-1M2 10V2M9 10V-3"/></g>
+<text x="918.0" y="178" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F4EC" text-anchor="middle" >Web Apps</text>
+<text x="918.0" y="198" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#7FA392" text-anchor="middle" >FastAPI · Node.js</text>
+</svg>

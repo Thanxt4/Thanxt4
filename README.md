@@ -1,73 +1,63 @@
-<div align="center">
+<!-- ============================================================ -->
+<!--   Thanxt4 · profile README — all graphics are custom SVGs in /assets  -->
+<!-- ============================================================ -->
 
-# Hi there, I'm Thanat Punturerg 👋
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Thanat Punturerg — Industrial AI · Computer Vision · Factory Automation" />
+</p>
 
-### QC / Production Engineer, building AI tools for food manufacturing
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Thanxt4&label=PROFILE%20VIEWS&color=3DDC84&style=for-the-badge" alt="profile views" />
+  <a href="mailto:pun29tanut@gmail.com"><img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATE-0B1813?style=for-the-badge&labelColor=3DDC84" alt="open to collaborate" /></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=480&lines=Building+AI+for+Food+Production+%26+Quality+Control;Computer+Vision+%2B+Time+Series+%2B+Automation;Internal+Tools%3A+FastAPI+%2B+Docker+%2B+Airflow)](https://git.io/typing-svg)
+<img src="./assets/title-about.svg" width="100%" alt="01 System profile" />
+<img src="./assets/about.svg" width="100%" alt="whoami — Thanat Punturerg, Industrial AI developer in food manufacturing" />
 
-</div>
+<img src="./assets/title-pipeline.svg" width="100%" alt="02 Pipeline" />
+<img src="./assets/pipeline.svg" width="100%" alt="Industrial Camera → PLC → Raspberry Pi → YOLO/COCO → LLM/VLM/XGBoost → FastAPI/Node.js web apps" />
 
----
+<img src="./assets/title-stack.svg" width="100%" alt="03 Tech stack" />
+<img src="./assets/stack.svg" width="100%" alt="Python, C++, JavaScript, HTML, CSS · Machine Learning, XGBoost, Regression, Time Series · YOLO, COCO, Object Detection, Image Processing · LLM, VLM · PLC, Industrial Camera, Raspberry Pi · Node.js, FastAPI, Docker, Airflow, PostgreSQL, Streamlit · Thai (native), English (intermediate)" />
 
-### About Me
+<img src="./assets/title-projects.svg" width="100%" alt="04 Featured projects" />
 
-- Working in **food manufacturing & quality control**, bridging production improvement with software
-- Building internal tools: **AI defect detection, meeting-summary bots, delay/process tracking apps**
-- Hands-on with **computer vision (YOLO), time series analysis, and backend development**
-- Thai (Native) · English (Intermediate)
+<p align="center">
+  <a href="https://github.com/Thanxt4/AI-food_production"><img src="./assets/project-1.svg" width="49%" alt="AI-food_production" /></a>
+  <a href="https://github.com/Thanxt4/AI-Meeting-Summary"><img src="./assets/project-2.svg" width="49%" alt="AI-Meeting-Summary" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Thanxt4/Ai-Rawmat"><img src="./assets/project-3.svg" width="49%" alt="Ai-Rawmat" /></a>
+  <a href="https://github.com/Thanxt4/Process-Analysis-"><img src="./assets/project-4.svg" width="49%" alt="Process-Analysis-" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Thanxt4/ColdRoom-App"><img src="./assets/project-5.svg" width="49%" alt="ColdRoom-App" /></a>
+  <a href="https://github.com/Thanxt4/Delay-RM"><img src="./assets/project-6.svg" width="49%" alt="Delay-RM" /></a>
+</p>
 
----
+<img src="./assets/title-telemetry.svg" width="100%" alt="05 Telemetry" />
 
-### Skills & Languages
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Thanxt4&show_icons=true&include_all_commits=true&count_private=true&bg_color=0B1813&title_color=3DDC84&icon_color=22D3EE&text_color=E6F4EC&border_color=1C3A2B&ring_color=3DDC84&border_radius=14" alt="GitHub stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thanxt4&layout=compact&langs_count=8&bg_color=0B1813&title_color=3DDC84&icon_color=22D3EE&text_color=E6F4EC&border_color=1C3A2B&ring_color=3DDC84&border_radius=14" alt="Top languages" />
+</p>
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=Thanxt4&background=0B1813&border=1C3A2B&stroke=1C3A2B&ring=3DDC84&fire=FBBF24&currStreakNum=E6F4EC&sideNums=E6F4EC&currStreakLabel=3DDC84&sideLabels=7FA392&dates=7FA392&border_radius=14" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Thanxt4&bg_color=0B1813&color=7FA392&line=3DDC84&point=22D3EE&area=true&area_color=3DDC84&title_color=E6F4EC&hide_border=true&radius=14" alt="Contribution graph" />
+</p>
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/snake-dark.svg" alt="contribution snake" />
+</p>
 
-**Programming**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+<img src="./assets/title-contact.svg" width="100%" alt="06 Contact" />
 
-**AI & Data**
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Time Series Analysis](https://img.shields.io/badge/Time%20Series%20Analysis-4169E1?style=flat-square)
-![Regression](https://img.shields.io/badge/Regression-0E7FBF?style=flat-square)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
+<p align="center">
+  <a href="mailto:pun29tanut@gmail.com"><img src="./assets/btn-mail.svg" width="49%" alt="Email pun29tanut@gmail.com" /></a>
+  <a href="https://github.com/Thanxt4"><img src="./assets/btn-github.svg" width="49%" alt="github.com/Thanxt4" /></a>
+</p>
 
-**Tools & Backend**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Backend Development](https://img.shields.io/badge/Backend%20Development-000000?style=flat-square)
-
-**Languages**
-![Thai](https://img.shields.io/badge/Thai-Native-A855F7?style=flat-square)
-![English](https://img.shields.io/badge/English-Intermediate-6C757D?style=flat-square)
-
----
-
-### 📌 Featured Projects
-
-| Repository | Description |
-|---|---|
-| [AI-food_production](https://github.com/Thanxt4/AI-food_production) | AI applied to the food production line |
-| [AI-Meeting-Summary](https://github.com/Thanxt4/AI-Meeting-Summary) | AI-powered meeting transcription & summary tool |
-| [ColdRoom-App](https://github.com/Thanxt4/ColdRoom-App) | Cold storage / Ante room tracking app |
-| [Delay-RM](https://github.com/Thanxt4/Delay-RM) | Raw material delay tracking tool |
-| [Process-Analysis-](https://github.com/Thanxt4/Process-Analysis-) | Process control & analysis tool |
-| [Driver_config_Apetizer](https://github.com/Thanxt4/Driver_config_Apetizer) | Driver/config utility |
-
----
-
-<div align="center">
-
-### GitHub Stats
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Thanxt4&show_icons=true&theme=github_dark&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thanxt4&layout=compact&theme=github_dark&hide_border=true" />
-
-### Contact
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pun29tanut@gmail.com)
-
-</div>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="End of line — thanks for visiting" />
+</p>
