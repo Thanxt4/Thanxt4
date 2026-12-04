@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" fill="none">
+<style>@keyframes wave { from { transform: translateX(0) } to { transform: translateX(-500px) } }
+    .w1 { animation: wave 9s linear infinite; } .w2 { animation: wave 14s linear infinite reverse; }</style>
+<defs><clipPath id="fc"><rect width="1000" height="150" rx="16"/></clipPath>
+    <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E9F57" stop-opacity=".35"/><stop offset="1" stop-color="#0E9F57" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#fc)"><rect width="1000" height="150" fill="#F4FAF6"/>
+<path class="w2" d="M0 98 C125 82 125 82 250 98 C375 114 375 114 500 98 C625 82 625 82 750 98 C875 114 875 114 1000 98 C1125 82 1125 82 1250 98 C1375 114 1375 114 1500 98 C1625 82 1625 82 1750 98 C1875 114 1875 114 2000 98 V150 H0 Z" fill="#0891B2" fill-opacity=".10"/>
+<path class="w1" d="M0 110 C125 96 125 96 250 110 C375 124 375 124 500 110 C625 96 625 96 750 110 C875 124 875 124 1000 110 C1125 96 1125 96 1250 110 C1375 124 1375 124 1500 110 C1625 96 1625 96 1750 110 C1875 124 1875 124 2000 110 V150 H0 Z" fill="url(#wg)"/>
+<text x="500.0" y="52" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#0E9F57" text-anchor="middle" letter-spacing="4">END OF LINE  ·  THANKS FOR VISITING</text>
+<text x="500.0" y="82" font-family="'Leelawadee UI', 'Noto Sans Thai', Tahoma, 'Segoe UI', sans-serif" font-size="15" font-weight="400" fill="#4E6E5E" text-anchor="middle" >ขอบคุณที่แวะมาครับ — let's build smarter factories together</text>
+</g>
+<rect x=".5" y=".5" width="999" height="149" rx="16" stroke="#CFE3D7"/>
+</svg>

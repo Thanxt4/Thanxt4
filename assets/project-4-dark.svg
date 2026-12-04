@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="150" viewBox="0 0 490 150" fill="none">
+<style>@keyframes sweep { from { transform: translateX(-120px) } to { transform: translateX(560px) } }
+    .sweep { animation: sweep 4s ease-in-out infinite; }</style>
+<defs><clipPath id="cc"><rect width="490" height="150" rx="14"/></clipPath>
+        <linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#3DDC84" stop-opacity="0"/><stop offset=".5" stop-color="#3DDC84"/><stop offset="1" stop-color="#3DDC84" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#cc)"><rect width="490" height="150" fill="#0B1813"/>
+<rect width="4" height="150" fill="#3572A5"/>
+<g class="sweep" style="animation-delay:2.1s"><rect x="0" y="0" width="120" height="2" fill="url(#sg)"/></g>
+<g transform="translate(26,22)" stroke="#7FA392" stroke-width="1.6" fill="none"><path d="M2 1h10a2 2 0 0 1 2 2v13H4a2 2 0 0 0-2 2V1z"/><path d="M2 18a2 2 0 0 0 2 2h10v-4"/></g>
+<text x="50" y="38" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" font-weight="600" fill="#7FA392" text-anchor="start" >Thanxt4 /</text>
+<text x="122.96875" y="39" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#E6F4EC" text-anchor="start" >Process-Analysis-</text>
+<rect x="408" y="22" width="60" height="22" rx="11" stroke="#1C3A2B"/>
+<text x="438" y="37" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="600" fill="#7FA392" text-anchor="middle" >public</text>
+<text x="26" y="74" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7FA392" text-anchor="start" >Analyses production process data to find where the line loses</text>
+<text x="26" y="95" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7FA392" text-anchor="start" >time and quality.</text>
+<path d="M26 108H466" stroke="#1C3A2B"/>
+<circle cx="32" cy="129" r="6" fill="#3572A5"/>
+<text x="45" y="134" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E6F4EC" text-anchor="start" >Python</text>
+<text x="466" y="134" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#3DDC84" text-anchor="end" letter-spacing="1.5">VIEW REPO  →</text>
+</g>
+<rect x=".5" y=".5" width="489" height="149" rx="14" stroke="#1C3A2B"/>
+</svg>

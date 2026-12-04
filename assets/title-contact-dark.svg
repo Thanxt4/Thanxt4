@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" fill="none">
+<style>@keyframes pulse { from {transform: translateX(-90px)} to {transform: translateX(621px)} }
+    .pulse { animation: pulse 3.5s ease-in-out infinite; }</style>
+<defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#3DDC84" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#3DDC84"/><stop offset="1" stop-color="#3DDC84" stop-opacity="0"/></linearGradient>
+    <clipPath id="lc"><rect x="343" y="28" width="621" height="6"/></clipPath></defs>
+<rect x=".5" y=".5" width="999" height="63" rx="14" fill="#06100C" stroke="#1C3A2B"/>
+<g transform="translate(16,0)">
+<rect x="1" y="14" width="54" height="36" rx="8" stroke="#3DDC84" stroke-width="1.5" fill="#3DDC84" fill-opacity=".08"/>
+<text x="28" y="38" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" font-weight="700" fill="#3DDC84" text-anchor="middle" >06</text>
+<text x="72" y="41" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif" font-size="22" font-weight="800" fill="#E6F4EC" text-anchor="start" letter-spacing="3">CONTACT</text>
+<text x="216.921875" y="40" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="12" font-weight="400" fill="#7FA392" text-anchor="start" >// open a line</text>
+<path d="M343 31H964" stroke="#1C3A2B" stroke-width="2"/>
+<g clip-path="url(#lc)"><g class="pulse"><rect x="343" y="29.5" width="90" height="3" fill="url(#pg)"/></g></g>
+<circle cx="960" cy="31" r="3.5" fill="#3DDC84"/>
+</g>
+</svg>
