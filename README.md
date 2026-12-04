@@ -75,14 +75,14 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Thanxt4&show_icons=true&include_all_commits=true&count_private=true&bg_color=0B1813&title_color=3DDC84&icon_color=22D3EE&text_color=E6F4EC&border_color=1C3A2B&ring_color=3DDC84&border_radius=14" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Thanxt4&show_icons=true&include_all_commits=true&count_private=true&bg_color=FFFFFF&title_color=0E9F57&icon_color=0891B2&text_color=0B1F16&border_color=CFE3D7&ring_color=0E9F57&border_radius=14" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Thanxt4&show_icons=true&include_all_commits=true&count_private=true&bg_color=0B1813&title_color=3DDC84&icon_color=22D3EE&text_color=E6F4EC&border_color=1C3A2B&ring_color=3DDC84&border_radius=14" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/stats-light.svg" />
+  <img width="49%" src="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/stats-dark.svg" alt="GitHub stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Thanxt4&layout=compact&langs_count=8&bg_color=0B1813&title_color=3DDC84&icon_color=22D3EE&text_color=E6F4EC&border_color=1C3A2B&ring_color=3DDC84&border_radius=14" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Thanxt4&layout=compact&langs_count=8&bg_color=FFFFFF&title_color=0E9F57&icon_color=0891B2&text_color=0B1F16&border_color=CFE3D7&ring_color=0E9F57&border_radius=14" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thanxt4&layout=compact&langs_count=8&bg_color=0B1813&title_color=3DDC84&icon_color=22D3EE&text_color=E6F4EC&border_color=1C3A2B&ring_color=3DDC84&border_radius=14" alt="Top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/langs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/langs-light.svg" />
+  <img width="49%" src="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/langs-dark.svg" alt="Top languages" />
 </picture>
 </p>
 <p align="center">
@@ -94,9 +94,9 @@
 </p>
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Thanxt4&bg_color=0B1813&color=7FA392&line=3DDC84&point=22D3EE&area=true&area_color=3DDC84&title_color=E6F4EC&hide_border=true&radius=14" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Thanxt4&bg_color=FFFFFF&color=4E6E5E&line=0E9F57&point=0891B2&area=true&area_color=0E9F57&title_color=0B1F16&hide_border=true&radius=14" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Thanxt4&bg_color=0B1813&color=7FA392&line=3DDC84&point=22D3EE&area=true&area_color=3DDC84&title_color=E6F4EC&hide_border=true&radius=14" alt="Contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/activity-light.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/activity-dark.svg" alt="Contribution activity" />
 </picture>
 </p>
 <p align="center">
