@@ -26,7 +26,10 @@ jobs:
         env:
           # Optional: add a PAT secret GH_STATS_TOKEN (read:user, repo) to include private contributions.
           GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/telemetry.py "${{ github.repository_owner }}" dist
+        run: |
+          # snk runs in Docker and leaves dist/ owned by root
+          sudo chown -R "$(id -u):$(id -g)" dist
+          python3 .github/scripts/telemetry.py "${{ github.repository_owner }}" dist
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
