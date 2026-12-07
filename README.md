@@ -85,13 +85,6 @@
   <img width="49%" src="https://raw.githubusercontent.com/Thanxt4/Thanxt4/output/langs-dark.svg" alt="Top languages" />
 </picture>
 </p>
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Thanxt4&background=0B1813&border=1C3A2B&stroke=1C3A2B&ring=3DDC84&fire=FBBF24&currStreakNum=E6F4EC&sideNums=E6F4EC&currStreakLabel=3DDC84&sideLabels=7FA392&dates=7FA392&border_radius=14" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Thanxt4&background=FFFFFF&border=CFE3D7&stroke=CFE3D7&ring=0E9F57&fire=D97706&currStreakNum=0B1F16&sideNums=0B1F16&currStreakLabel=0E9F57&sideLabels=4E6E5E&dates=4E6E5E&border_radius=14" />
-  <img width="100%" src="https://streak-stats.demolab.com?user=Thanxt4&background=0B1813&border=1C3A2B&stroke=1C3A2B&ring=3DDC84&fire=FBBF24&currStreakNum=E6F4EC&sideNums=E6F4EC&currStreakLabel=3DDC84&sideLabels=7FA392&dates=7FA392&border_radius=14" alt="GitHub streak" />
-</picture>
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/title-contact-dark.svg" />
